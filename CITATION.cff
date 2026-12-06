@@ -5,6 +5,7 @@ type: software
 authors:
   - name: PressureVesselCore contributors
 version: 0.1.0
+doi: 10.5281/zenodo.24891668
 date-released: 2026-12-06
 license: MIT
 repository-code: https://github.com/lyullee/pressure-vessel-core
