@@ -1,0 +1,64 @@
+name: Publish PressureVesselCore to PyPI
+
+on:
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: pypi-publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    name: Publish v0.1.0 release artifacts
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment: pypi
+    permissions:
+      id-token: write
+    steps:
+      - name: Download and verify the released wheel and source distribution
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          from email.parser import BytesParser
+          from hashlib import sha256
+          from pathlib import Path
+          from urllib.request import urlopen
+          import tarfile
+          import zipfile
+
+          package = "pressure_vessel_core"
+          version = "0.1.0"
+          release = "https://github.com/lyullee/pressure-vessel-core/releases/download/v0.1.0"
+          expected = {
+              f"{package}-{version}-py3-none-any.whl": "a456db30da8edaba578720bcd1118c8f6cad3041494cf138a57380d3f72cd8b4",
+              f"{package}-{version}.tar.gz": "f02666b7ab65748065838d50ff8c669f579c6bf146cf09839336e5d510be9f27",
+          }
+          dist = Path("dist")
+          dist.mkdir()
+          for name, digest in expected.items():
+              with urlopen(f"{release}/{name}", timeout=30) as response:
+                  blob = response.read(1024 * 1024 + 1)
+              if sha256(blob).hexdigest() != digest:
+                  raise SystemExit(f"SHA-256 mismatch for {name}")
+              path = dist / name
+              path.write_bytes(blob)
+              if path.suffix == ".whl":
+                  with zipfile.ZipFile(path) as archive:
+                      metadata = archive.read(f"{package}-{version}.dist-info/METADATA")
+              else:
+                  with tarfile.open(path) as archive:
+                      with archive.extractfile(f"{package}-{version}/PKG-INFO") as member:
+                          metadata = member.read()
+              fields = BytesParser().parsebytes(metadata)
+              if (fields["Name"], fields["Version"], fields["License-Expression"]) != (
+                  "pressure-vessel-core", version, "MIT"
+              ):
+                  raise SystemExit(f"Unexpected package metadata for {name}")
+              print(f"Verified {name}")
+          PY
+      - name: Publish verified distributions
+        uses: pypa/gh-action-pypi-publish@7245906fb61fa33a13554f9d5fb856fe61758086 # v1.14.3

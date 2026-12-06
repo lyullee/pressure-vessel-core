@@ -11,6 +11,7 @@ import sys
 
 MANIFEST = "PUBLIC_MANIFEST.json"
 TOP_LEVEL = {".gitattributes", ".gitignore", "CITATION.cff", "LICENSE", "NOTICE.md", "README.md", "pyproject.toml"}
+PUBLISH_WORKFLOW = ".github/workflows/publish.yml"
 SOURCE_DIRECTORIES = {"pressure_vessel_core", "tests", "tools"}
 TEXT_TOKEN = re.compile(
     r"(?im)%(?:PDF)-|BEGIN [A-Z ]*PRIVATE KEY|\b(?:gh[pousr]_|github_pat_)[A-Za-z0-9_]{20,}"
@@ -36,7 +37,7 @@ def regular_files(folder, skip_git=False):
 
 def allowed_file(name):
     path = PurePosixPath(name)
-    return name in TOP_LEVEL or (
+    return name in TOP_LEVEL or name == PUBLISH_WORKFLOW or (
         len(path.parts) == 2
         and path.parts[0] in SOURCE_DIRECTORIES
         and re.fullmatch(r"[a-z][a-z0-9_]*\.py|_[a-z0-9_]+\.py", path.name)
