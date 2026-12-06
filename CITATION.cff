@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite this release."
+title: PressureVesselCore
+type: software
+authors:
+  - name: PressureVesselCore contributors
+version: 0.1.0
+date-released: 2026-12-06
+license: MIT
+repository-code: https://github.com/lyullee/pressure-vessel-core
+url: https://github.com/lyullee/pressure-vessel-core/releases/tag/v0.1.0

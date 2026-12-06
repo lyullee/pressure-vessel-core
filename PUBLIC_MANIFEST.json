@@ -1,0 +1,33 @@
+{
+  "files": {
+    ".gitattributes": "d60f352d0db1404c70afb4bb8b2ca3fd1c610572aa40720e8a0b7baa7885418c",
+    ".gitignore": "6d2b015ef67d61a9b713b7d7b1a76a14a889cc2dc81ddc986d848690d529ccd9",
+    "CITATION.cff": "dff093f601c5967b96f4fd841a672bb06b25894f2225e4ce3a4ed7f839f99b78",
+    "LICENSE": "81417d1b9c2e19229c1783a1025bae092320409be50083d012337122befed6e6",
+    "NOTICE.md": "a05988855fd76e8e3e18f6e3ce0b3634d70d932b132f296e29c1d6e5f8ecd42a",
+    "README.md": "1f4b87fd973a7cc5d16c6d4b5de1c389761b8551bdc7e021860b766df295cb6f",
+    "pressure_vessel_core/__init__.py": "8306e8b9578a9bdbfe9d80277a71c195246b59204c0cebc2fd05b894cfd0f31f",
+    "pressure_vessel_core/_contract.py": "1a26dcafbb6547c560e99e1f85b27f51d8754eb5f38499e6f2552186594a4d5e",
+    "pressure_vessel_core/appendix1.py": "c43431825bc1195b9fd48aaf7ba88e917173eba62e268f8fabbeea66fe863544",
+    "pressure_vessel_core/impact_tests.py": "9e2ce7d9bd32f87bc1f114a123f422cb91fb986548025a255c920b347ea971dc",
+    "pressure_vessel_core/pressure_tests.py": "9f9436471fa3bdae9563e2921c6ab15ccc47d3d9cf2089ba93eefdcf6cddcd4e",
+    "pressure_vessel_core/u1.py": "f6ab3d1d58fac0b06043ebd00f37ab6f2692953d56b8d74d1393477c3fb50554",
+    "pressure_vessel_core/u3.py": "e3e8e6b3f35b90bd042af9d8e19498d037c625460595ce63e9751bc23c263801",
+    "pressure_vessel_core/ug16.py": "b1d6a6c1700d92422ba3549e1f5c7bb00bf5b67c47156f0173a0f5a57ebcff10",
+    "pressure_vessel_core/ug23.py": "29dc99fdf8a8fadc306ba0f50640c15c8b349b2374eeab0ac67e62e67a4e9aad",
+    "pressure_vessel_core/ug27.py": "6b6f3b123c6c317909ee3e92da4421651f57e8ce84d56ea5fe787ccc03a5ab6e",
+    "pressure_vessel_core/ug27_shell.py": "9a7ce3fbb64c7779624b0feb76b329fbd3ae3b598eb8978db60b8cd5781e42d9",
+    "pressure_vessel_core/ug28.py": "8ee3553ddd3f676bc6ced7acb8ab9f10b040033e0b20ee57a2a31446524ae1a2",
+    "pressure_vessel_core/ug32.py": "639ac97d2a00e8c1310f26f5376a13cd01e467a1094680146f8f4c2184d0f0a2",
+    "pressure_vessel_core/ug37.py": "6ed53c41065a75e7d3f45da7f7f6b97606daddd12b2284284b632984c3ddc06e",
+    "pressure_vessel_core/ug40.py": "477a46612ef0e038e280b5056b2375ffe5f631a6254aa446981d4180c1378fb2",
+    "pressure_vessel_core/ug43.py": "10720f06780835bb752708724cd6c6be03ae1b298cf311b2e9fde6c7b79c0003",
+    "pyproject.toml": "01046a237515574d8c0b41c01a6faac5462208bf1bc5e95b0a7025f04183eebb",
+    "tests/test_public_api.py": "0197aacfb793ccd19adb2bcd1091ed5c14d8dfc0c05964577febb41684095059",
+    "tools/check_public_boundary.py": "72601476170a95000f7e973c9e978d8f054c45649fe27486a252d77f2a115e92"
+  },
+  "license": "MIT",
+  "project": "PressureVesselCore",
+  "status": "release",
+  "version": "0.1.0"
+}

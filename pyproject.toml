@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pressure-vessel-core"
+version = "0.1.0"
+description = "Selected ASME VIII-1 (2017) calculation and evidence checks"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE", "NOTICE.md"]
+
+[project.urls]
+Repository = "https://github.com/lyullee/pressure-vessel-core"
+Release = "https://github.com/lyullee/pressure-vessel-core/releases/tag/v0.1.0"
+
+[tool.setuptools]
+packages = ["pressure_vessel_core"]
+include-package-data = false
