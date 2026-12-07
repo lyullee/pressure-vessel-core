@@ -17,8 +17,8 @@ Use Python 3.10 or newer. The library has no third-party runtime dependencies.
 python -m pip install pressure-vessel-core==0.1.0
 ```
 
-For offline installation, download the wheel and `SHA256SUMS` from the GitHub
-release. Check the wheel's SHA-256 against the release list before installing.
+For offline installation, download the v0.1.0 wheel and check its SHA-256
+before installing. [Download wheel](https://github.com/lyullee/pressure-vessel-core/releases/download/v0.1.0/pressure_vessel_core-0.1.0-py3-none-any.whl) · [SHA256SUMS](https://github.com/lyullee/pressure-vessel-core/releases/download/v0.1.0/SHA256SUMS)
 
 ```sh
 python -m pip install --no-index --no-deps pressure_vessel_core-0.1.0-py3-none-any.whl
@@ -222,7 +222,7 @@ Path("pressure-run.json").write_text(json.dumps(record, indent=2, allow_nan=Fals
 The v0.1.0 wheel and source distribution on PyPI match the reviewed GitHub
 release artifacts. Isolated installs on Python 3.12 and 3.14 passed the seven
 public tests and the original release examples. Zenodo archives the reviewed
-source ZIP for this version. [v0.1.0 verification receipt](https://github.com/lyullee/pressure-vessel-core/releases/download/v0.1.0/verification_receipt.json)
+source ZIP for this version. [Download source ZIP](https://github.com/lyullee/pressure-vessel-core/releases/download/v0.1.0/pressure-vessel-core-public-0.1.0.zip) · [v0.1.0 verification receipt](https://github.com/lyullee/pressure-vessel-core/releases/download/v0.1.0/verification_receipt.json)
 
 The library evaluates individual rules. Review the full set of applicable
 design, fabrication and inspection requirements separately before using the
